@@ -4,7 +4,7 @@ For more details on the Android application please visit [Android-Application](h
 
 For more details on the Server side please visit [Node.js Server](https://github.com/progressivePRV/PosterExamination/wiki/Node.js-Server)
 
-For more details on the Admin Portal please visit [Admin-Portal]()
+For more details on the Admin Portal please visit [Admin-Portal](https://github.com/progressivePRV/PosterExamination/wiki/Admin-Portal)
 
 ## **External Video Demo Link**
 
